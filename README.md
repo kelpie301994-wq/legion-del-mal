@@ -1,5 +1,5 @@
 
-# 🦹‍♂️ La Legión del Mal - Desde remoto y local 
+# 🦹‍♂️ La Legión del Mal - Desde remoto y local  -- prueba
 
 >>>>>>> 10a5ac0 (fix: actualizar README local)
 
@@ -38,7 +38,7 @@ Somos la alianza definitiva de supervillanos. Mientras los héroes se dividen en
 - **Catwoman** — Robos de alta precisión
 - **Venom** — Fuerza bruta y operaciones de intimidación
 - **Green Goblin** — Tecnología avanzada y tácticas de terror
--
+- **Paola Martinez** - ...
 -
 -
 -
